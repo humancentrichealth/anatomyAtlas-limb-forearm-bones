@@ -1,0 +1,9 @@
+{
+  "job": "LIMB-FOREARM-BONES",
+  "assetId": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Articulated left adult female radius and ulna teaching fixture in common metric frame. Maintains a bowed radius with radial head, neck, bicipital tuberosity, sigmoid notch and styloid; full ulna with olecranon, trochlear and radial notches, coronoid, head and styloid. Two separate geometric medullary compartments. The proximal interosseous vascular interval is a measured open passage; exact midshaft section retains actual membrane tissue.",
+  "openScope": "Same-donor alignment, parameterized membrane mechanics, articular cartilage and humeral/carpal contacts, full physiologic motion, vascular flow, clinical use and visitor validation remain open. Bone marrow occupies medullary compartments in vivo. Proximal interosseous aperture had zero exact enclosed mesh contours; 1,020 legacy region-2 triangles in diagnostic excluded from qualification because raster sampling linked separate boundaries.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2"
+}

@@ -1,0 +1,1258 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2",
+  "handoff_bytes": 55763,
+  "handoff_sha256": "3eefb4fd4e212f247ccdb3e060459937c55a0225910b02a7cab518f30e87ecee",
+  "checked_at": "2026-11-29T23:17:57.439551+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.10d",
+      "bytes": 644160,
+      "sha256": "d06c5f14b8ec0843b6d027dd86d402524ded254743f82e558b20f467971e40e7",
+      "claimed": "d06c5f14b8ec0843b6d027dd86d402524ded254743f82e558b20f467971e40e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.sdfb",
+      "bytes": 395200,
+      "sha256": "17cc4fd175c2b3454866f09c149c6d834c12065c53da2929019c7e3e4085f3ff",
+      "claimed": "17cc4fd175c2b3454866f09c149c6d834c12065c53da2929019c7e3e4085f3ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.hmc",
+      "bytes": 9266360,
+      "sha256": "2e3308876c8fe5c38fcda954b7177b5ed3f4c55db0d0e2ddde7966c1cc923535",
+      "claimed": "2e3308876c8fe5c38fcda954b7177b5ed3f4c55db0d0e2ddde7966c1cc923535"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\element.q42",
+      "bytes": 10902,
+      "sha256": "0a3a6456be56f41b8c6a5cecb836377e9463aa7c4f32cd909f70ec62e3e84f24",
+      "claimed": "0a3a6456be56f41b8c6a5cecb836377e9463aa7c4f32cd909f70ec62e3e84f24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.q42",
+      "bytes": 10902,
+      "sha256": "cb792f295324c9e786a800a60582da133e2205d42c3f96befff3533fd1f9fccd",
+      "claimed": "cb792f295324c9e786a800a60582da133e2205d42c3f96befff3533fd1f9fccd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 231353,
+      "sha256": "5bcd55e9b0d83a5d037f088ea830fedf300d23c9da7d13975708efb200068f06",
+      "claimed": "5bcd55e9b0d83a5d037f088ea830fedf300d23c9da7d13975708efb200068f06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 157913,
+      "sha256": "d68bdbe13a42679ac9ece7dc27cac651c5a839ee6ea87795361df53d1dd9ad7c",
+      "claimed": "d68bdbe13a42679ac9ece7dc27cac651c5a839ee6ea87795361df53d1dd9ad7c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 239478,
+      "sha256": "f6ec8146a90f0eef25c140b1a039f6b6c5dac05050da4368e41829c433d9e69b",
+      "claimed": "f6ec8146a90f0eef25c140b1a039f6b6c5dac05050da4368e41829c433d9e69b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave59\\limb-wrist-carpal-r2\\author.py",
+      "bytes": 85938,
+      "sha256": "eb11841b2d039807126dadb1630c0718d4e353f25a15d44fef8665bc1d9b82b0",
+      "claimed": "eb11841b2d039807126dadb1630c0718d4e353f25a15d44fef8665bc1d9b82b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave71\\rt-personal-sanctuary-dyad-r2\\author.py",
+      "bytes": 79982,
+      "sha256": "728c3fc25377fe92ffe71b492228b8a5d83bb4dcdcde2f870cdb26cd39ab4d8a",
+      "claimed": "728c3fc25377fe92ffe71b492228b8a5d83bb4dcdcde2f870cdb26cd39ab4d8a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\strict\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.hmc",
+      "bytes": 9266360,
+      "sha256": "2e3308876c8fe5c38fcda954b7177b5ed3f4c55db0d0e2ddde7966c1cc923535",
+      "claimed": "2e3308876c8fe5c38fcda954b7177b5ed3f4c55db0d0e2ddde7966c1cc923535"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\preview\\review-receipt.json",
+      "bytes": 3990,
+      "sha256": "5cd4a25ccda0af7de7c0c66f7fd34d32f1dbc73670ea6dfeca278b49c5f5e34c",
+      "claimed": "5cd4a25ccda0af7de7c0c66f7fd34d32f1dbc73670ea6dfeca278b49c5f5e34c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\signed-geometric-qualification.json",
+      "bytes": 9193,
+      "sha256": "79bcae85fb770fa9e62731293c8779e7e69f072169b4696c251770cdcab077d5",
+      "claimed": "79bcae85fb770fa9e62731293c8779e7e69f072169b4696c251770cdcab077d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\preview.log",
+      "bytes": 126,
+      "sha256": "e9afee749a4af680ecb6a94260a8a818193e45a554624cb6bad0132763080a80",
+      "claimed": "e9afee749a4af680ecb6a94260a8a818193e45a554624cb6bad0132763080a80"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\verify.log",
+      "bytes": 4900,
+      "sha256": "1b528ddc80f30c1631dbc239e05174364ca9c88ca84b649eaf538d68485eee67",
+      "claimed": "1b528ddc80f30c1631dbc239e05174364ca9c88ca84b649eaf538d68485eee67"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\produce.log",
+      "bytes": 411,
+      "sha256": "a35719301750de1543c161b2d281ffca44d9fdda7d71cdd8dde3950ec1e20f77",
+      "claimed": "a35719301750de1543c161b2d281ffca44d9fdda7d71cdd8dde3950ec1e20f77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\reopen.log",
+      "bytes": 425,
+      "sha256": "5dd6fece12fffc31b59f63611a99ebc48223cee1007b2cdd8a928ed766bd3b3d",
+      "claimed": "5dd6fece12fffc31b59f63611a99ebc48223cee1007b2cdd8a928ed766bd3b3d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\geometry-a\\registration.json",
+      "bytes": 2107,
+      "sha256": "824bfdd7bf583846433ffd02a5e09d39ddc764313083e31e985dba3d5289dd8a",
+      "claimed": "824bfdd7bf583846433ffd02a5e09d39ddc764313083e31e985dba3d5289dd8a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\native-model-validation.json",
+      "bytes": 4372,
+      "sha256": "6340455b54c5dca02cf6921b781787159c909a88c64b05c2bebabeac2f3e7f58",
+      "claimed": "6340455b54c5dca02cf6921b781787159c909a88c64b05c2bebabeac2f3e7f58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\model-parameter-ledger.json",
+      "bytes": 4752,
+      "sha256": "567bf0d6bcdc91c4945d6bed4a86026955675853072ec3fba41fbbed16333cb0",
+      "claimed": "567bf0d6bcdc91c4945d6bed4a86026955675853072ec3fba41fbbed16333cb0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\primary-medullary-qualification.json",
+      "bytes": 2462,
+      "sha256": "99a1dbeefde671da6900f9dce6867e39b301654b2628ae40d53129be8c79ca58",
+      "claimed": "99a1dbeefde671da6900f9dce6867e39b301654b2628ae40d53129be8c79ca58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\osteological-skl2-properties.json",
+      "bytes": 2025,
+      "sha256": "5463c393ff1287596fecc5201a2a343a03ea60f31f7642608c65d54fdbd8b44a",
+      "claimed": "5463c393ff1287596fecc5201a2a343a03ea60f31f7642608c65d54fdbd8b44a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\geometry-b\\anatomic-registration.json",
+      "bytes": 5975,
+      "sha256": "c9e75acf1f0bcf85bb36897d44e69dbd0bf0db68d8671f9d01a19a042a5f0b0e",
+      "claimed": "c9e75acf1f0bcf85bb36897d44e69dbd0bf0db68d8671f9d01a19a042a5f0b0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\geometry-b\\registered-attachment-clearance.json",
+      "bytes": 524,
+      "sha256": "ae5b8157e845218e07410a3134f92d6963b056e7c9a4cd4bf476b8a14467d053",
+      "claimed": "ae5b8157e845218e07410a3134f92d6963b056e7c9a4cd4bf476b8a14467d053"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\repaired\\triangle-crossings.json",
+      "bytes": 871,
+      "sha256": "198593811959f543fe0c14c0f1689343f117489460b40100e9323692bb9774e6",
+      "claimed": "198593811959f543fe0c14c0f1689343f117489460b40100e9323692bb9774e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\motion\\motion-receipt.json",
+      "bytes": 2590,
+      "sha256": "6c72beb4496ff80900d3b046e8c15553150dfd8ee245bbff80dd79c82081e8cc",
+      "claimed": "6c72beb4496ff80900d3b046e8c15553150dfd8ee245bbff80dd79c82081e8cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\antialias.py",
+      "bytes": 1549,
+      "sha256": "3d03f4de725f0a743c6793868dc37c678e4de0491da00c08d9ed1a5e57313c02",
+      "claimed": "3d03f4de725f0a743c6793868dc37c678e4de0491da00c08d9ed1a5e57313c02"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\author.py",
+      "bytes": 6133,
+      "sha256": "69b1a2ed38e208582e4f4e99094efa556926c58efe947f62421b6ce2a3ff9e1f",
+      "claimed": "69b1a2ed38e208582e4f4e99094efa556926c58efe947f62421b6ce2a3ff9e1f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\controls.py",
+      "bytes": 1181,
+      "sha256": "071812864aab9484f829297a3e30f052b3c82b5037a6cc8f66b33322f912a5da",
+      "claimed": "071812864aab9484f829297a3e30f052b3c82b5037a6cc8f66b33322f912a5da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\crossings.py",
+      "bytes": 1049,
+      "sha256": "9b0e488b8ba5d47e10faa2ba841af9bae102f84801657ae57552f40fc86998be",
+      "claimed": "9b0e488b8ba5d47e10faa2ba841af9bae102f84801657ae57552f40fc86998be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\exact_route.py",
+      "bytes": 1895,
+      "sha256": "1cb0d63568a743a5e232af0fb7a1dcce1308d8cd35b2a4d30a907721ce6022be",
+      "claimed": "1cb0d63568a743a5e232af0fb7a1dcce1308d8cd35b2a4d30a907721ce6022be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\finish.py",
+      "bytes": 7068,
+      "sha256": "74bae1c9498ff3e44d23330f31e47f3b06514fb9efc32bc40ea52d1551de51a5",
+      "claimed": "74bae1c9498ff3e44d23330f31e47f3b06514fb9efc32bc40ea52d1551de51a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\geometry.py",
+      "bytes": 7213,
+      "sha256": "0dc6e987ad311d8afc1bac997b3714b96c7b56ef955ff938362ce961ec29ad0a",
+      "claimed": "0dc6e987ad311d8afc1bac997b3714b96c7b56ef955ff938362ce961ec29ad0a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\landmarks.py",
+      "bytes": 1407,
+      "sha256": "01fc78583596ed6453caa3da79b2f9089adc13cfc2630ee736f6eac94aee8200",
+      "claimed": "01fc78583596ed6453caa3da79b2f9089adc13cfc2630ee736f6eac94aee8200"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\motion.py",
+      "bytes": 2468,
+      "sha256": "9becca1aec7d224c08c747627b9636334739d9ac25a39988d874aa719a4ae230",
+      "claimed": "9becca1aec7d224c08c747627b9636334739d9ac25a39988d874aa719a4ae230"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\motion_collision.py",
+      "bytes": 1120,
+      "sha256": "6ae228d58212d53bee26e299c841048e0596cab3a212b2c7741dc851aa5dab8d",
+      "claimed": "6ae228d58212d53bee26e299c841048e0596cab3a212b2c7741dc851aa5dab8d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\open_controls.py",
+      "bytes": 997,
+      "sha256": "f4e1aecefedb75758fd1c9fa76e5927623cab4e157da85bd16b0a678721e9bc5",
+      "claimed": "f4e1aecefedb75758fd1c9fa76e5927623cab4e157da85bd16b0a678721e9bc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\open_interval.py",
+      "bytes": 1604,
+      "sha256": "a38bc0794c0ac9515c66a56525dc25354721f9a8b976b6d0010e03762805e400",
+      "claimed": "a38bc0794c0ac9515c66a56525dc25354721f9a8b976b6d0010e03762805e400"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\osteology.py",
+      "bytes": 2724,
+      "sha256": "c2040f2bbc53977c55be720c0c4c4c697824104dda39b9b27c5373d17345a748",
+      "claimed": "c2040f2bbc53977c55be720c0c4c4c697824104dda39b9b27c5373d17345a748"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\osteology_native_receipt.py",
+      "bytes": 1643,
+      "sha256": "557703629f6ac492fc3874d60af84b5eab0483f793f509396f6d8e3aebc276c5",
+      "claimed": "557703629f6ac492fc3874d60af84b5eab0483f793f509396f6d8e3aebc276c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\primary_medulla.py",
+      "bytes": 3837,
+      "sha256": "7f5a887fe70eb01d47d13936e4cd4f0726e921693eab5d989aee082c11bc9b78",
+      "claimed": "7f5a887fe70eb01d47d13936e4cd4f0726e921693eab5d989aee082c11bc9b78"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\primary_select.py",
+      "bytes": 1015,
+      "sha256": "191133f0bdf96ac0710928faa29a38d5bdf14e40ff638086ab47926e8a5be879",
+      "claimed": "191133f0bdf96ac0710928faa29a38d5bdf14e40ff638086ab47926e8a5be879"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\qualify.py",
+      "bytes": 5587,
+      "sha256": "fb8cbc60d5415eb2d59f32a53c8732f9a53163930b0cd73728ad835574d5cfaa",
+      "claimed": "fb8cbc60d5415eb2d59f32a53c8732f9a53163930b0cd73728ad835574d5cfaa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\release.py",
+      "bytes": 7303,
+      "sha256": "a7829d67d29f3130541f53e425e5197ddbdb81bd858d1e343079c34c03ce6fc7",
+      "claimed": "a7829d67d29f3130541f53e425e5197ddbdb81bd858d1e343079c34c03ce6fc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\repair.py",
+      "bytes": 4478,
+      "sha256": "c37940ce686cadfcda428ef39d92f5b0191b3c246353e7c82aac2ad6efaaae57",
+      "claimed": "c37940ce686cadfcda428ef39d92f5b0191b3c246353e7c82aac2ad6efaaae57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\sources.py",
+      "bytes": 1655,
+      "sha256": "d5a2d34472d096d8c0519895d096f540eab98a3d0bd579078e7c5151cabf16e9",
+      "claimed": "d5a2d34472d096d8c0519895d096f540eab98a3d0bd579078e7c5151cabf16e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\tissue_terms.py",
+      "bytes": 1963,
+      "sha256": "99a0c09310237e45d0e178539eef4b0bb1c41aa0f6fd07172bccc229b7a6084b",
+      "claimed": "99a0c09310237e45d0e178539eef4b0bb1c41aa0f6fd07172bccc229b7a6084b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\validate.py",
+      "bytes": 5130,
+      "sha256": "78e0ef49c4b906d99bf672debbcdda50b7ac76c74253570cfbea03c6639fb871",
+      "claimed": "78e0ef49c4b906d99bf672debbcdda50b7ac76c74253570cfbea03c6639fb871"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\motion\\radius-neutral-collision-screen.json",
+      "bytes": 882,
+      "sha256": "e43da82b698632156eb3a5d36d0a3da09cf336ca38e0cc3ce99c994d32230768",
+      "claimed": "e43da82b698632156eb3a5d36d0a3da09cf336ca38e0cc3ce99c994d32230768"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\motion\\radius-pronation-12deg-collision-screen.json",
+      "bytes": 898,
+      "sha256": "bf01b94b3e9c7b2e22436d5e971291ab7d319581e69de50acd538285e756a3f7",
+      "claimed": "bf01b94b3e9c7b2e22436d5e971291ab7d319581e69de50acd538285e756a3f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\motion\\radius-supination-12deg-collision-screen.json",
+      "bytes": 900,
+      "sha256": "fbf9c0910c6f2844d9687a4fc438865a347da0a993d74715f65a5af94f63a11d",
+      "claimed": "fbf9c0910c6f2844d9687a4fc438865a347da0a993d74715f65a5af94f63a11d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics\\element.n3",
+      "bytes": 21466,
+      "sha256": "9e8fa0f2c9f48fb88554fd32526d6e719295f9580880b1fb364d03f9a1deaa76",
+      "claimed": "9e8fa0f2c9f48fb88554fd32526d6e719295f9580880b1fb364d03f9a1deaa76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics\\element.q42",
+      "bytes": 10902,
+      "sha256": "0a3a6456be56f41b8c6a5cecb836377e9463aa7c4f32cd909f70ec62e3e84f24",
+      "claimed": "0a3a6456be56f41b8c6a5cecb836377e9463aa7c4f32cd909f70ec62e3e84f24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics\\element.q42-readback-0.log",
+      "bytes": 6138,
+      "sha256": "c23fa8538172f63e0a2326b034b863c9d201e307981956a37056d212546db660",
+      "claimed": "c23fa8538172f63e0a2326b034b863c9d201e307981956a37056d212546db660"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics\\element.q42-readback-1.log",
+      "bytes": 2173,
+      "sha256": "82dcd2bc2f20f55aea044d42357b383e082c9b8482186eae295498f0050b0864",
+      "claimed": "82dcd2bc2f20f55aea044d42357b383e082c9b8482186eae295498f0050b0864"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics\\element.q42-readback-2.log",
+      "bytes": 1797,
+      "sha256": "6c4d6e6c264049f84cd04a63011f0db789f782d4f72ebbda3330773550bdb1d0",
+      "claimed": "6c4d6e6c264049f84cd04a63011f0db789f782d4f72ebbda3330773550bdb1d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics\\element.q42.log",
+      "bytes": 879,
+      "sha256": "745f04d1c982c56379022cf785df90643c4e3cb527dbdcc755451a6b0d4a1e78",
+      "claimed": "745f04d1c982c56379022cf785df90643c4e3cb527dbdcc755451a6b0d4a1e78"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.q42",
+      "bytes": 10902,
+      "sha256": "cb792f295324c9e786a800a60582da133e2205d42c3f96befff3533fd1f9fccd",
+      "claimed": "cb792f295324c9e786a800a60582da133e2205d42c3f96befff3533fd1f9fccd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.q42-readback-0.log",
+      "bytes": 6220,
+      "sha256": "da7c0f05c50dd6c911117b10132d1b792c96e741cdf1da4d43a885df2d8b6bd0",
+      "claimed": "da7c0f05c50dd6c911117b10132d1b792c96e741cdf1da4d43a885df2d8b6bd0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.q42-readback-1.log",
+      "bytes": 2255,
+      "sha256": "a5960146f0c21075d96ab94ca1ac8417dec1afdeb4309fe0b701dcfa922a1428",
+      "claimed": "a5960146f0c21075d96ab94ca1ac8417dec1afdeb4309fe0b701dcfa922a1428"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.q42-readback-2.log",
+      "bytes": 1879,
+      "sha256": "2f42eff538940d5249417a6dec6532308b910533d3d1821f648b1da24a95c237",
+      "claimed": "2f42eff538940d5249417a6dec6532308b910533d3d1821f648b1da24a95c237"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.q42.log",
+      "bytes": 1125,
+      "sha256": "037a0b17392368f422d424d5d1cfda3bb7fff01e4d6d637d64eeabd4254917fd",
+      "claimed": "037a0b17392368f422d424d5d1cfda3bb7fff01e4d6d637d64eeabd4254917fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics\\manifest.q42.yaml",
+      "bytes": 3385,
+      "sha256": "2ccf9af029f70e9910289f4c8c0900df7032a2257fee3ea933ca45a0ab35975f",
+      "claimed": "2ccf9af029f70e9910289f4c8c0900df7032a2257fee3ea933ca45a0ab35975f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics\\rules.n3",
+      "bytes": 285,
+      "sha256": "1740ed3aabd6e25270105e991e4f276e4e8f2ca6facf59950378e8e9415cbfb2",
+      "claimed": "1740ed3aabd6e25270105e991e4f276e4e8f2ca6facf59950378e8e9415cbfb2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics\\shape.shacl.ttl",
+      "bytes": 565,
+      "sha256": "022d479fe0b5fa07a2da937080ed7f8e82473d3ce448e5d37138f6c0cda0624d",
+      "claimed": "022d479fe0b5fa07a2da937080ed7f8e82473d3ce448e5d37138f6c0cda0624d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics\\shape.shex",
+      "bytes": 291,
+      "sha256": "3a5b54d823d7e4c3f17693d9f2b594296e2242e088a46527d1c110ce83fd4155",
+      "claimed": "3a5b54d823d7e4c3f17693d9f2b594296e2242e088a46527d1c110ce83fd4155"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\central-interosseous-membrane.10d",
+      "bytes": 265984,
+      "sha256": "0f5f2390d07248e031881aaab64ca1b6fad84013db4d1b9aa65e39299279f98b",
+      "claimed": "0f5f2390d07248e031881aaab64ca1b6fad84013db4d1b9aa65e39299279f98b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\central-interosseous-membrane.sdfb",
+      "bytes": 248896,
+      "sha256": "1c6eff1f6eb95f782551dbf499d39df4ee3eaab43cd681106d4781b213c0e97f",
+      "claimed": "1c6eff1f6eb95f782551dbf499d39df4ee3eaab43cd681106d4781b213c0e97f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\element.n3",
+      "bytes": 21466,
+      "sha256": "9e8fa0f2c9f48fb88554fd32526d6e719295f9580880b1fb364d03f9a1deaa76",
+      "claimed": "9e8fa0f2c9f48fb88554fd32526d6e719295f9580880b1fb364d03f9a1deaa76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 3385,
+      "sha256": "2ccf9af029f70e9910289f4c8c0900df7032a2257fee3ea933ca45a0ab35975f",
+      "claimed": "2ccf9af029f70e9910289f4c8c0900df7032a2257fee3ea933ca45a0ab35975f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\proximal-interosseous-open-interval.10d",
+      "bytes": 290944,
+      "sha256": "7ae3772653108c4a8830af38e59f200eb56ec3785da0ab7b2d38d0c5bc2805c3",
+      "claimed": "7ae3772653108c4a8830af38e59f200eb56ec3785da0ab7b2d38d0c5bc2805c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\proximal-interosseous-open-interval.sdfb",
+      "bytes": 191296,
+      "sha256": "40bf1c4cf3235c081f668503d0558c86835633230b86f407b4d470e0683ce25f",
+      "claimed": "40bf1c4cf3235c081f668503d0558c86835633230b86f407b4d470e0683ce25f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\radius-midshaft-medullary.10d",
+      "bytes": 306560,
+      "sha256": "b44ac5e5344631e8c1a01fc13d0c8e73e5df1d26900be4f6eb6b0f146a9e259c",
+      "claimed": "b44ac5e5344631e8c1a01fc13d0c8e73e5df1d26900be4f6eb6b0f146a9e259c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\radius-midshaft-medullary.sdfb",
+      "bytes": 235072,
+      "sha256": "c8fdee52d93bdba15d7f48d9113924d3244e5ae39bd487e1fb6f03e3cc139136",
+      "claimed": "c8fdee52d93bdba15d7f48d9113924d3244e5ae39bd487e1fb6f03e3cc139136"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\rules.n3",
+      "bytes": 285,
+      "sha256": "1740ed3aabd6e25270105e991e4f276e4e8f2ca6facf59950378e8e9415cbfb2",
+      "claimed": "1740ed3aabd6e25270105e991e4f276e4e8f2ca6facf59950378e8e9415cbfb2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\shape.shacl.ttl",
+      "bytes": 565,
+      "sha256": "022d479fe0b5fa07a2da937080ed7f8e82473d3ce448e5d37138f6c0cda0624d",
+      "claimed": "022d479fe0b5fa07a2da937080ed7f8e82473d3ce448e5d37138f6c0cda0624d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\shape.shex",
+      "bytes": 291,
+      "sha256": "3a5b54d823d7e4c3f17693d9f2b594296e2242e088a46527d1c110ce83fd4155",
+      "claimed": "3a5b54d823d7e4c3f17693d9f2b594296e2242e088a46527d1c110ce83fd4155"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\ulna-midshaft-medullary.10d",
+      "bytes": 296192,
+      "sha256": "462266267651fbdc03550f1f44d333cd2d1c4f543e57cc86d2c5b6fa6c07a922",
+      "claimed": "462266267651fbdc03550f1f44d333cd2d1c4f543e57cc86d2c5b6fa6c07a922"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\ulna-midshaft-medullary.sdfb",
+      "bytes": 224704,
+      "sha256": "f7076c5d084246d9b4a3b58908975edd29a2b6a4de5b771727d1cbf33ca8d1d4",
+      "claimed": "f7076c5d084246d9b4a3b58908975edd29a2b6a4de5b771727d1cbf33ca8d1d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\authoring\\exact-cardinal-cuts.vibe",
+      "bytes": 831,
+      "sha256": "5bb458236d5aed5790813c421e4511ad363a4427156a5df1867c1dc99f98a1a5",
+      "claimed": "5bb458236d5aed5790813c421e4511ad363a4427156a5df1867c1dc99f98a1a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\authoring\\primary-medullary-companion.vibe",
+      "bytes": 412,
+      "sha256": "710811cf0f7b0a7c3d40bf1a0bc45e1d1b4e62b19bb96f49efc9e7ffb02ab110",
+      "claimed": "710811cf0f7b0a7c3d40bf1a0bc45e1d1b4e62b19bb96f49efc9e7ffb02ab110"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\authoring\\primary-seal.vibe",
+      "bytes": 5353,
+      "sha256": "f82d2a8de44d5e4914225c0a2ce456f8a105b8ae846ad4e275b8d8e26bcc74d9",
+      "claimed": "f82d2a8de44d5e4914225c0a2ce456f8a105b8ae846ad4e275b8d8e26bcc74d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\authoring\\proximal-open-cuts.vibe",
+      "bytes": 1404,
+      "sha256": "60c729f36315c4b8e0d9977b5ba95a40224b7b269c74bb13884dd531d19c268a",
+      "claimed": "60c729f36315c4b8e0d9977b5ba95a40224b7b269c74bb13884dd531d19c268a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\authoring\\radius-medullary-field.vibe",
+      "bytes": 2936,
+      "sha256": "939d65f0255d52805fe462e34f32f722a9419d71c6a17db5bf6f87a9ba1a4f19",
+      "claimed": "939d65f0255d52805fe462e34f32f722a9419d71c6a17db5bf6f87a9ba1a4f19"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\authoring\\ulna-medullary-field.vibe",
+      "bytes": 2922,
+      "sha256": "6e6e8a2dbbcc769667b17614517283a4f5f090f48e4f0d1d4ffbf2ecf5100796",
+      "claimed": "6e6e8a2dbbcc769667b17614517283a4f5f090f48e4f0d1d4ffbf2ecf5100796"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\control-sources\\exact-cardinal-neutral.10d",
+      "bytes": 644160,
+      "sha256": "2791b9bd29ce70494887a439a632463510ba8d7e3df67de018d6c1d927871dfb",
+      "claimed": "2791b9bd29ce70494887a439a632463510ba8d7e3df67de018d6c1d927871dfb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\control-sources\\exact-cardinal-neutral.sdfb",
+      "bytes": 395200,
+      "sha256": "2261efb549b71ee5edd4b2fe9b3c52541a85fd2a8700a006dd2f9bcdc71e09e1",
+      "claimed": "2261efb549b71ee5edd4b2fe9b3c52541a85fd2a8700a006dd2f9bcdc71e09e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\evidence\\exact-proximal-route.json",
+      "bytes": 1728,
+      "sha256": "3f60ba777157994ef945306ffc08f4d96c960e95e48ccf812f4d7cd0a05fb4b9",
+      "claimed": "3f60ba777157994ef945306ffc08f4d96c960e95e48ccf812f4d7cd0a05fb4b9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\evidence\\motion-receipt.json",
+      "bytes": 2590,
+      "sha256": "6c72beb4496ff80900d3b046e8c15553150dfd8ee245bbff80dd79c82081e8cc",
+      "claimed": "6c72beb4496ff80900d3b046e8c15553150dfd8ee245bbff80dd79c82081e8cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\evidence\\osteological-skl2-properties.json",
+      "bytes": 2025,
+      "sha256": "5463c393ff1287596fecc5201a2a343a03ea60f31f7642608c65d54fdbd8b44a",
+      "claimed": "5463c393ff1287596fecc5201a2a343a03ea60f31f7642608c65d54fdbd8b44a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\evidence\\primary-medullary-qualification.json",
+      "bytes": 2462,
+      "sha256": "99a1dbeefde671da6900f9dce6867e39b301654b2628ae40d53129be8c79ca58",
+      "claimed": "99a1dbeefde671da6900f9dce6867e39b301654b2628ae40d53129be8c79ca58"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\evidence\\registered-attachment-clearance.json",
+      "bytes": 524,
+      "sha256": "ae5b8157e845218e07410a3134f92d6963b056e7c9a4cd4bf476b8a14467d053",
+      "claimed": "ae5b8157e845218e07410a3134f92d6963b056e7c9a4cd4bf476b8a14467d053"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\evidence\\registration.json",
+      "bytes": 2107,
+      "sha256": "824bfdd7bf583846433ffd02a5e09d39ddc764313083e31e985dba3d5289dd8a",
+      "claimed": "824bfdd7bf583846433ffd02a5e09d39ddc764313083e31e985dba3d5289dd8a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\evidence\\signed-geometric-qualification.json",
+      "bytes": 9193,
+      "sha256": "79bcae85fb770fa9e62731293c8779e7e69f072169b4696c251770cdcab077d5",
+      "claimed": "79bcae85fb770fa9e62731293c8779e7e69f072169b4696c251770cdcab077d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\evidence\\triangle-crossings.json",
+      "bytes": 871,
+      "sha256": "198593811959f543fe0c14c0f1689343f117489460b40100e9323692bb9774e6",
+      "claimed": "198593811959f543fe0c14c0f1689343f117489460b40100e9323692bb9774e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\motion\\radius-neutral-archetype.10d",
+      "bytes": 46400,
+      "sha256": "2d735135f975ae15335faa22625f69e87a1254f1bcc9c359adcade79a1c3451d",
+      "claimed": "2d735135f975ae15335faa22625f69e87a1254f1bcc9c359adcade79a1c3451d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\motion\\radius-pronation-12deg-archetype.10d",
+      "bytes": 46400,
+      "sha256": "49395d1e742f8359521414a925fd97c30f77701d01637a4758a8e0166c13e192",
+      "claimed": "49395d1e742f8359521414a925fd97c30f77701d01637a4758a8e0166c13e192"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\motion\\radius-supination-12deg-archetype.10d",
+      "bytes": 46400,
+      "sha256": "84cf8eeab742e03b958367f513f394e2549774e59d238f76b588d6a709448239",
+      "claimed": "84cf8eeab742e03b958367f513f394e2549774e59d238f76b588d6a709448239"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\motion\\ulna-fixed-archetype.10d",
+      "bytes": 108864,
+      "sha256": "50c59b565627963618877e8b853604337e79dcf2697f86f16c674cec8d8597d3",
+      "claimed": "50c59b565627963618877e8b853604337e79dcf2697f86f16c674cec8d8597d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\sections\\axial-midshaft-membrane-tissue-control.json",
+      "bytes": 954,
+      "sha256": "71708dd3a8c85a303bf338a42d70e905d4fcf346848b17e39bbd13d331069170",
+      "claimed": "71708dd3a8c85a303bf338a42d70e905d4fcf346848b17e39bbd13d331069170"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\sections\\axial-midshaft-radioulnar-interosseous.json",
+      "bytes": 1222,
+      "sha256": "980b907a7e2d8f2b0e9b8c3c796785d658bc8175d8388bd4272661ca0ba6d6a3",
+      "claimed": "980b907a7e2d8f2b0e9b8c3c796785d658bc8175d8388bd4272661ca0ba6d6a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\sections\\axial-midshaft-radius-isolated-medullary.json",
+      "bytes": 1242,
+      "sha256": "49219406227360ba7c9b56c06191457cd6d24ea315b8d393322d9dcad88cd324",
+      "claimed": "49219406227360ba7c9b56c06191457cd6d24ea315b8d393322d9dcad88cd324"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\sections\\axial-midshaft-ulna-isolated-medullary.json",
+      "bytes": 1239,
+      "sha256": "3760ecc29598119c407b880120bfca9a834b9aadc5d619ec739c9d6ee3b73b09",
+      "claimed": "3760ecc29598119c407b880120bfca9a834b9aadc5d619ec739c9d6ee3b73b09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\sections\\coronal-articulated-radius-ulna.json",
+      "bytes": 1222,
+      "sha256": "4cb59fe861c5a58ea5945940492fbdae66ebe22febd764a526a5a68d87ce6e82",
+      "claimed": "4cb59fe861c5a58ea5945940492fbdae66ebe22febd764a526a5a68d87ce6e82"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\sections\\offset-axial-primary-medullary-companion.json",
+      "bytes": 1241,
+      "sha256": "d86fef0189571e69c18608314c303645be3f673be1d80dbb1b27329e125ee4c5",
+      "claimed": "d86fef0189571e69c18608314c303645be3f673be1d80dbb1b27329e125ee4c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\sections\\offset-coronal-proximal-interosseous-open-interval.json",
+      "bytes": 928,
+      "sha256": "3654fda4d4a1a7db60de5685223d0788d0daa3b8b2c532a46bd33497fdca9b20",
+      "claimed": "3654fda4d4a1a7db60de5685223d0788d0daa3b8b2c532a46bd33497fdca9b20"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\export\\sections\\sagittal-olecranon-trochlear-notch.json",
+      "bytes": 1217,
+      "sha256": "9257a84c0deec33992b919dfb786b42daa58861ba45e9e792a1c58b61c2c597f",
+      "claimed": "9257a84c0deec33992b919dfb786b42daa58861ba45e9e792a1c58b61c2c597f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\fields\\aperture\\export\\sections\\oblique-proximal-interosseous-oblique-cord-aperture.json",
+      "bytes": 1251,
+      "sha256": "28137fa5c1867ca9760f905c42fe0e56fe5a06f8efa66466a682388538414b2a",
+      "claimed": "28137fa5c1867ca9760f905c42fe0e56fe5a06f8efa66466a682388538414b2a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\repaired\\field-open\\produce.log",
+      "bytes": 364,
+      "sha256": "acc32409e8db655aef36387a37a3847b7d6064b8623083eee91a4211bf3ac3df",
+      "claimed": "acc32409e8db655aef36387a37a3847b7d6064b8623083eee91a4211bf3ac3df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\osteological-controls\\produce.log",
+      "bytes": 371,
+      "sha256": "bb1dc452f8eb690457d3f0884d1226eec49c8fccad7fe099400ee98f92f05052",
+      "claimed": "bb1dc452f8eb690457d3f0884d1226eec49c8fccad7fe099400ee98f92f05052"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\neutral-exact-controls\\produce.log",
+      "bytes": 373,
+      "sha256": "1a52ac8a8917d1b90f4dd86da345f7d6567bb820491dff1cfdcac0bd0972d9b7",
+      "claimed": "1a52ac8a8917d1b90f4dd86da345f7d6567bb820491dff1cfdcac0bd0972d9b7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\primary-medullary-selected-controls\\produce.log",
+      "bytes": 399,
+      "sha256": "09244506f09af50870efc617e0841460105cd1aa49c33fb8d4f261607ac1f2d5",
+      "claimed": "09244506f09af50870efc617e0841460105cd1aa49c33fb8d4f261607ac1f2d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\clean-primary-plane.json",
+      "bytes": 844,
+      "sha256": "c46459d36959f7a9e7788e3dbc2730a5d6e1888b9ff378e4a3ff44543a718c56",
+      "claimed": "c46459d36959f7a9e7788e3dbc2730a5d6e1888b9ff378e4a3ff44543a718c56"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\neutral-cardinal-registration-proof.json",
+      "bytes": 1445,
+      "sha256": "01c8ac5954f15534be1def581dc43f32ce096d6c23a59872e06ee4e711ba5e1b",
+      "claimed": "01c8ac5954f15534be1def581dc43f32ce096d6c23a59872e06ee4e711ba5e1b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\geometry-b\\repaired-articulated-forearm.obj",
+      "bytes": 1031280,
+      "sha256": "81160a71fec4942dbfc05bbcde33b862641f69a5d18d8d7f6823d29cd23d22aa",
+      "claimed": "81160a71fec4942dbfc05bbcde33b862641f69a5d18d8d7f6823d29cd23d22aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\geometry-b\\repaired-midshaft-membrane.obj",
+      "bytes": 50068,
+      "sha256": "a1397f483c0f77a40aae675c0eecfcdc11317bf0b63ac281c038d20bc22f4a6b",
+      "claimed": "a1397f483c0f77a40aae675c0eecfcdc11317bf0b63ac281c038d20bc22f4a6b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\geometry-b\\repaired-proximal-open-interval.obj",
+      "bytes": 371343,
+      "sha256": "bc2f4307faf8c2aeb00088ec52936e36c237c9c3fa98fea5a9a8386eb2199355",
+      "claimed": "bc2f4307faf8c2aeb00088ec52936e36c237c9c3fa98fea5a9a8386eb2199355"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\exact-proximal-route.json",
+      "bytes": 1728,
+      "sha256": "3f60ba777157994ef945306ffc08f4d96c960e95e48ccf812f4d7cd0a05fb4b9",
+      "claimed": "3f60ba777157994ef945306ffc08f4d96c960e95e48ccf812f4d7cd0a05fb4b9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\exact-cardinal-contours.json",
+      "bytes": 1813,
+      "sha256": "a2902c9528f7093befddbe19134e079e3c945dfd33309c449c067eb4ca5a6e00",
+      "claimed": "a2902c9528f7093befddbe19134e079e3c945dfd33309c449c067eb4ca5a6e00"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\proper-crossing-screen.json",
+      "bytes": 205339,
+      "sha256": "591c7aa9eca305c6e17c64b52a1931fce702e5ded529abae751969ba2813b208",
+      "claimed": "591c7aa9eca305c6e17c64b52a1931fce702e5ded529abae751969ba2813b208"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\selection.json",
+      "bytes": 5046,
+      "sha256": "63b4b2b0ff17a7fdc2a9669c1eed17de8f885c318c77d91a841a7935cecfc768",
+      "claimed": "63b4b2b0ff17a7fdc2a9669c1eed17de8f885c318c77d91a841a7935cecfc768"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\historical\\producer-handoff-before-selection-binding.json",
+      "bytes": 55316,
+      "sha256": "b0045d22a6496b7b9551d7c960fb75efe25f2b2640c8e2caf188d461a3b15b0e",
+      "claimed": "b0045d22a6496b7b9551d7c960fb75efe25f2b2640c8e2caf188d461a3b15b0e"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.hmc",
+      "bytes": 7157263,
+      "sha256": "f8528000aaa0eb7d8eec7fdc53e23abdeeed69eecaae5a296bfee4b04b0e5fa2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\neutral-exact-controls\\controls.hmc",
+      "bytes": 678254,
+      "sha256": "a127a833d958d237ad0da722b9e6b9b435a4ec19fafc43745aceeb6bcab7f393"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\open-aperture-control\\open-interval.hmc",
+      "bytes": 617688,
+      "sha256": "d31c142e43ee82c93e25a7dc2c93142b7f5af4df76b0e66576d8cf59f69f9834"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\osteological-controls\\controls.hmc",
+      "bytes": 949757,
+      "sha256": "554c662649d4452f8a7ab45957a6beb8ee2173749bcd2a2e903a5994b01c7aaa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\primary-medullary-offset-controls\\controls.hmc",
+      "bytes": 718686,
+      "sha256": "077df1e5355550ae8b27ba967f09345f14ebe4bf2996247ac228a1fddc160d2d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\primary-medullary-selected-controls\\controls.hmc",
+      "bytes": 665158,
+      "sha256": "a9e7c92393232687a0cd37233dd6ac9f03f09696fd240e6ee033132b35ad9422"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\repaired\\field-membrane\\field.hmc",
+      "bytes": 555788,
+      "sha256": "6013d4a40b506b606f3803e1bfa8971186ca09f904062f390e1b53eb069b723c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\repaired\\field-open\\field.hmc",
+      "bytes": 613136,
+      "sha256": "c6d15710df2159eced9a0f0ef7a257714e8420d2eb5995bb99494f42a384ccf8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\repaired\\field-osteological\\field.hmc",
+      "bytes": 1313207,
+      "sha256": "78af7954199dda24914503634a63c21df647fa178f15c8471c23dc7574375420"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\repaired\\field-whole\\field.hmc",
+      "bytes": 1313206,
+      "sha256": "46e31e1ef8f5680ee7d985ca55d8dbd31ff3c305628049dc51cfcf7bb2f714ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\repaired\\open-controls\\controls.hmc",
+      "bytes": 339377,
+      "sha256": "174274b5e44f6d29f6bd04b964e90083a3f58f810ba056ca498f43ff9bade94b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\fields\\aperture\\native.hmc",
+      "bytes": 613141,
+      "sha256": "df3734d09c48e40db7954fcfae33908867c7a4799d4bdaf79dfc349e7aa6d74c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\fields\\medullary-radius\\native.hmc",
+      "bytes": 637733,
+      "sha256": "1e022828aa17bf3777f039e54da04670e22944fa3bc701b43afd61d15698aa8b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\fields\\medullary-ulna\\native.hmc",
+      "bytes": 617231,
+      "sha256": "dd09cd3c04ed0f1438ce82bf15ae0b4856b136fab604f8aa1306c55bbaf1309c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\fields\\membrane\\native.hmc",
+      "bytes": 530804,
+      "sha256": "99665eee0f1b52c9131fbd2a303b2bc7d427f9ee1b2fe7894d668034cec0de1c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\fields\\whole\\native.hmc",
+      "bytes": 1306213,
+      "sha256": "c161278be0439e8b9f45f1ed85c743d3d414e1fc547b05481915e294277e0364"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\fields\\whole\\retry.hmc",
+      "bytes": 1306213,
+      "sha256": "c161278be0439e8b9f45f1ed85c743d3d414e1fc547b05481915e294277e0364"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\strict\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.hmc",
+      "bytes": 7157263,
+      "sha256": "f8528000aaa0eb7d8eec7fdc53e23abdeeed69eecaae5a296bfee4b04b0e5fa2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\source\\aperture\\proximal-native-aperture-archetype.10d",
+      "bytes": 100672,
+      "sha256": "34cf55e6991b3d192dc34b45a7f590bb2a5a09ec37e6fc216e68f78e3fca1646"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\source\\medullary-radius\\radius-midshaft-medullary-archetype.10d",
+      "bytes": 71488,
+      "sha256": "3a22f48d56618eda9e97ad4848f3ef371ac1ea081fecc9ca5490ca1f3bbb8a83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\source\\medullary-ulna\\ulna-midshaft-medullary-archetype.10d",
+      "bytes": 71488,
+      "sha256": "0e8ed038039e9ca838af1bffd64b68623c8410be6120ef86181960dea8c97017"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\source\\membrane\\central-interosseous-membrane-archetype.10d",
+      "bytes": 7040,
+      "sha256": "04d7a4c0542d85c1d73d73d1896458794a526d1dec3575a43079650cded58ecd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\source\\whole\\articulated-osseous-pair-archetype.10d",
+      "bytes": 234944,
+      "sha256": "1d25aacc97ae38a0ba78acbb97ab59663e7c647877f1440d482e835f6867b50d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\repaired\\source-membrane\\repaired-midshaft-membrane-archetype.10d",
+      "bytes": 17088,
+      "sha256": "76a94975b6189684b782bc34306cb5d05df67f414485470c5f10f6af0a20181e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\repaired\\source-open\\repaired-proximal-open-interval-archetype.10d",
+      "bytes": 99648,
+      "sha256": "602472ca63207a30e0f43b5488f55423e87192f379bb33f4960c566035715bae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\repaired\\source-whole\\repaired-articulated-forearm-archetype.10d",
+      "bytes": 245056,
+      "sha256": "7a9ad324dc1b4a9772b61bfa7cd22832f1b7dd567f835e8e472e5b30d3a9e8e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\repaired\\source-whole-canonical-iri\\repaired-articulated-forearm-archetype.10d",
+      "bytes": 244992,
+      "sha256": "df01292e08ddd4ac98fdfb1b25eda121032dfeee530a51ecee8dc05b1a19fe99"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\repaired\\field-whole\\export\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.10d",
+      "bytes": 644160,
+      "sha256": "2791b9bd29ce70494887a439a632463510ba8d7e3df67de018d6c1d927871dfb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\repaired\\field-osteological\\export\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.10d",
+      "bytes": 644160,
+      "sha256": "d06c5f14b8ec0843b6d027dd86d402524ded254743f82e558b20f467971e40e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\repaired\\field-open\\export\\proximal-interosseous-open-interval.10d",
+      "bytes": 290944,
+      "sha256": "7ae3772653108c4a8830af38e59f200eb56ec3785da0ab7b2d38d0c5bc2805c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\repaired\\field-membrane\\export\\central-interosseous-membrane.10d",
+      "bytes": 265984,
+      "sha256": "0f5f2390d07248e031881aaab64ca1b6fad84013db4d1b9aa65e39299279f98b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\open-aperture-control\\export\\proximal-interosseous-open-interval.10d",
+      "bytes": 291904,
+      "sha256": "1296c49b274a1dda8769aa14e066e9ce77f083034b4e2a87183c756c2312fa59"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\motion\\radius-neutral\\radius-neutral-archetype.10d",
+      "bytes": 46400,
+      "sha256": "2d735135f975ae15335faa22625f69e87a1254f1bcc9c359adcade79a1c3451d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\motion\\radius-pronation-12deg\\radius-pronation-12deg-archetype.10d",
+      "bytes": 46400,
+      "sha256": "49395d1e742f8359521414a925fd97c30f77701d01637a4758a8e0166c13e192"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\motion\\radius-supination-12deg\\radius-supination-12deg-archetype.10d",
+      "bytes": 46400,
+      "sha256": "84cf8eeab742e03b958367f513f394e2549774e59d238f76b588d6a709448239"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\motion\\ulna-fixed\\ulna-fixed-archetype.10d",
+      "bytes": 108864,
+      "sha256": "50c59b565627963618877e8b853604337e79dcf2697f86f16c674cec8d8597d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\fields\\whole\\export\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.10d",
+      "bytes": 634048,
+      "sha256": "11cb7dda74ef794e5c9e025db0652f80b98adb2817742a1269cfdc2392001223"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\fields\\whole\\retry-export\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.10d",
+      "bytes": 634048,
+      "sha256": "11cb7dda74ef794e5c9e025db0652f80b98adb2817742a1269cfdc2392001223"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\fields\\membrane\\export\\central-interosseous-membrane.10d",
+      "bytes": 255936,
+      "sha256": "34a1fdadf79b2ca14b75be513bc1eead5bedb4f91a123d46566117b60b600ad0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\fields\\medullary-ulna\\export\\ulna-midshaft-medullary.10d",
+      "bytes": 296192,
+      "sha256": "462266267651fbdc03550f1f44d333cd2d1c4f543e57cc86d2c5b6fa6c07a922"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\fields\\medullary-radius\\export\\radius-midshaft-medullary.10d",
+      "bytes": 306560,
+      "sha256": "b44ac5e5344631e8c1a01fc13d0c8e73e5df1d26900be4f6eb6b0f146a9e259c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\fields\\aperture\\export\\proximal-native-aperture.10d",
+      "bytes": 291968,
+      "sha256": "9d701bea57ab999f784959cc459ddb2fcdacd3d7d5577a9bbbb7eb4df48d4d68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\export\\central-interosseous-membrane.10d",
+      "bytes": 265984,
+      "sha256": "0f5f2390d07248e031881aaab64ca1b6fad84013db4d1b9aa65e39299279f98b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\export\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.10d",
+      "bytes": 644160,
+      "sha256": "d06c5f14b8ec0843b6d027dd86d402524ded254743f82e558b20f467971e40e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\export\\proximal-interosseous-open-interval.10d",
+      "bytes": 290944,
+      "sha256": "7ae3772653108c4a8830af38e59f200eb56ec3785da0ab7b2d38d0c5bc2805c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\export\\radius-midshaft-medullary.10d",
+      "bytes": 306560,
+      "sha256": "b44ac5e5344631e8c1a01fc13d0c8e73e5df1d26900be4f6eb6b0f146a9e259c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\export\\ulna-midshaft-medullary.10d",
+      "bytes": 296192,
+      "sha256": "462266267651fbdc03550f1f44d333cd2d1c4f543e57cc86d2c5b6fa6c07a922"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\strict\\export\\central-interosseous-membrane.10d",
+      "bytes": 265984,
+      "sha256": "0f5f2390d07248e031881aaab64ca1b6fad84013db4d1b9aa65e39299279f98b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\strict\\export\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.10d",
+      "bytes": 644160,
+      "sha256": "d06c5f14b8ec0843b6d027dd86d402524ded254743f82e558b20f467971e40e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\strict\\export\\proximal-interosseous-open-interval.10d",
+      "bytes": 290944,
+      "sha256": "7ae3772653108c4a8830af38e59f200eb56ec3785da0ab7b2d38d0c5bc2805c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\strict\\export\\radius-midshaft-medullary.10d",
+      "bytes": 306560,
+      "sha256": "b44ac5e5344631e8c1a01fc13d0c8e73e5df1d26900be4f6eb6b0f146a9e259c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\strict\\export\\ulna-midshaft-medullary.10d",
+      "bytes": 296192,
+      "sha256": "462266267651fbdc03550f1f44d333cd2d1c4f543e57cc86d2c5b6fa6c07a922"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\strict\\export\\motion\\radius-neutral-archetype.10d",
+      "bytes": 46400,
+      "sha256": "2d735135f975ae15335faa22625f69e87a1254f1bcc9c359adcade79a1c3451d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\strict\\export\\motion\\radius-pronation-12deg-archetype.10d",
+      "bytes": 46400,
+      "sha256": "49395d1e742f8359521414a925fd97c30f77701d01637a4758a8e0166c13e192"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\strict\\export\\motion\\radius-supination-12deg-archetype.10d",
+      "bytes": 46400,
+      "sha256": "84cf8eeab742e03b958367f513f394e2549774e59d238f76b588d6a709448239"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\strict\\export\\motion\\ulna-fixed-archetype.10d",
+      "bytes": 108864,
+      "sha256": "50c59b565627963618877e8b853604337e79dcf2697f86f16c674cec8d8597d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\export\\motion\\radius-neutral-archetype.10d",
+      "bytes": 46400,
+      "sha256": "2d735135f975ae15335faa22625f69e87a1254f1bcc9c359adcade79a1c3451d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\export\\motion\\radius-pronation-12deg-archetype.10d",
+      "bytes": 46400,
+      "sha256": "49395d1e742f8359521414a925fd97c30f77701d01637a4758a8e0166c13e192"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\export\\motion\\radius-supination-12deg-archetype.10d",
+      "bytes": 46400,
+      "sha256": "84cf8eeab742e03b958367f513f394e2549774e59d238f76b588d6a709448239"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\export\\motion\\ulna-fixed-archetype.10d",
+      "bytes": 108864,
+      "sha256": "50c59b565627963618877e8b853604337e79dcf2697f86f16c674cec8d8597d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\strict\\export\\central-interosseous-membrane.10d",
+      "bytes": 265984,
+      "sha256": "0f5f2390d07248e031881aaab64ca1b6fad84013db4d1b9aa65e39299279f98b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\strict\\export\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.10d",
+      "bytes": 644160,
+      "sha256": "d06c5f14b8ec0843b6d027dd86d402524ded254743f82e558b20f467971e40e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\strict\\export\\proximal-interosseous-open-interval.10d",
+      "bytes": 290944,
+      "sha256": "7ae3772653108c4a8830af38e59f200eb56ec3785da0ab7b2d38d0c5bc2805c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\strict\\export\\radius-midshaft-medullary.10d",
+      "bytes": 306560,
+      "sha256": "b44ac5e5344631e8c1a01fc13d0c8e73e5df1d26900be4f6eb6b0f146a9e259c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\strict\\export\\ulna-midshaft-medullary.10d",
+      "bytes": 296192,
+      "sha256": "462266267651fbdc03550f1f44d333cd2d1c4f543e57cc86d2c5b6fa6c07a922"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\strict\\export\\control-sources\\exact-cardinal-neutral.10d",
+      "bytes": 644160,
+      "sha256": "2791b9bd29ce70494887a439a632463510ba8d7e3df67de018d6c1d927871dfb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\strict\\export\\motion\\radius-neutral-archetype.10d",
+      "bytes": 46400,
+      "sha256": "2d735135f975ae15335faa22625f69e87a1254f1bcc9c359adcade79a1c3451d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\strict\\export\\motion\\radius-pronation-12deg-archetype.10d",
+      "bytes": 46400,
+      "sha256": "49395d1e742f8359521414a925fd97c30f77701d01637a4758a8e0166c13e192"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\strict\\export\\motion\\radius-supination-12deg-archetype.10d",
+      "bytes": 46400,
+      "sha256": "84cf8eeab742e03b958367f513f394e2549774e59d238f76b588d6a709448239"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\strict\\export\\motion\\ulna-fixed-archetype.10d",
+      "bytes": 108864,
+      "sha256": "50c59b565627963618877e8b853604337e79dcf2697f86f16c674cec8d8597d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\validation-dryrun\\semantics\\element.q42",
+      "bytes": 10639,
+      "sha256": "df061f3ce58937f25bb04ddea007a5806ce23409254c2b64b0e840c605898eca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\validation-dryrun\\semantics\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.q42",
+      "bytes": 10639,
+      "sha256": "50a856aabcebffe236e63fab448cba2906628df4fac84c61cfd91a28bfc9cea1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\export\\element.q42",
+      "bytes": 10639,
+      "sha256": "df061f3ce58937f25bb04ddea007a5806ce23409254c2b64b0e840c605898eca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\export\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.q42",
+      "bytes": 10639,
+      "sha256": "50a856aabcebffe236e63fab448cba2906628df4fac84c61cfd91a28bfc9cea1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\semantics\\element.q42",
+      "bytes": 10639,
+      "sha256": "df061f3ce58937f25bb04ddea007a5806ce23409254c2b64b0e840c605898eca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\semantics\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.q42",
+      "bytes": 10639,
+      "sha256": "50a856aabcebffe236e63fab448cba2906628df4fac84c61cfd91a28bfc9cea1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\semantics-before-offset\\element.q42",
+      "bytes": 8419,
+      "sha256": "ae779511c4b67e94649b68ef3bf3b9cfa28e6b6e3ba4c3f94f5eef1be0424fd4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\semantics-before-offset\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.q42",
+      "bytes": 8419,
+      "sha256": "d6717a5e8f051d933e83f76cdf9f7604da775c76608bc41cf70c70bb2fe51c84"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\semantics-before-osteology\\element.q42",
+      "bytes": 8423,
+      "sha256": "a75ed62518c2627392041b9faca12c8b457406744d83e9e6da60c4340cfa0559"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\semantics-before-osteology\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.q42",
+      "bytes": 8423,
+      "sha256": "c56eb51d6bc09274b3dff0c3e833dfc4610af3291627cce6a4a15a10272a3c70"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\semantics-original\\element.q42",
+      "bytes": 8298,
+      "sha256": "73e44007c56ff1f561a629394340762321726ccd3f7fff25589a693fcf415357"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\semantics-original\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.q42",
+      "bytes": 8298,
+      "sha256": "fe563f329e9e6605357831172bb5ed80b3833861db3ece3deea435501a78ffb2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\semantics-raster-exterior\\element.q42",
+      "bytes": 8508,
+      "sha256": "79d047241d42ab33609da291bb87cdf54d8e5007719a9c080b3b65012b6f1fe8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\semantics-raster-exterior\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.q42",
+      "bytes": 8508,
+      "sha256": "bb212889cd9e41967f1f77b6a1cbce8ded425e9eec02bd42d7bc21d46fca5eaf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\strict\\export\\element.q42",
+      "bytes": 10639,
+      "sha256": "df061f3ce58937f25bb04ddea007a5806ce23409254c2b64b0e840c605898eca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\strict\\export\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.q42",
+      "bytes": 10639,
+      "sha256": "50a856aabcebffe236e63fab448cba2906628df4fac84c61cfd91a28bfc9cea1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics-original\\element.q42",
+      "bytes": 8298,
+      "sha256": "73e44007c56ff1f561a629394340762321726ccd3f7fff25589a693fcf415357"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\semantics-original\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.q42",
+      "bytes": 8298,
+      "sha256": "fe563f329e9e6605357831172bb5ed80b3833861db3ece3deea435501a78ffb2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\strict\\export\\element.q42",
+      "bytes": 10902,
+      "sha256": "0a3a6456be56f41b8c6a5cecb836377e9463aa7c4f32cd909f70ec62e3e84f24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\strict\\export\\female-left-articulated-radius-ulna-olecranon-trochlear-notch-and-interosseous-space-skl2.q42",
+      "bytes": 10902,
+      "sha256": "cb792f295324c9e786a800a60582da133e2205d42c3f96befff3533fd1f9fccd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\repaired\\field-open\\export\\sections\\coronal-proximal-interosseous-open-interval.json",
+      "bytes": 1217,
+      "sha256": "595a3947fbcff1d6c07969760c38e7d40d980efded9aa3bfd03633a746241b1c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\osteological-controls\\export\\sections\\coronal-articulated-radius-ulna.json",
+      "bytes": 1242,
+      "sha256": "3fc09404df633a40a793b4883bacda920a761c3bdf70107cddeff35a1a1e921c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\open-aperture-control\\export\\sections\\coronal-proximal-interosseous-open-interval.json",
+      "bytes": 925,
+      "sha256": "604fb9c14d3994cfb963460afff91834df8605442ce11313c7d16f922928f006"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\neutral-exact-controls\\export\\sections\\coronal-articulated-radius-ulna.json",
+      "bytes": 1222,
+      "sha256": "4cb59fe861c5a58ea5945940492fbdae66ebe22febd764a526a5a68d87ce6e82"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\fields\\whole\\retry-export\\sections\\coronal-articulated-radius-ulna.json",
+      "bytes": 1222,
+      "sha256": "3a44836bb15563d8311c330720ec0b32b996c3b5fd88c84144f19d3d06915ae3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\native-a\\fields\\whole\\export\\sections\\coronal-articulated-radius-ulna.json",
+      "bytes": 1222,
+      "sha256": "3a44836bb15563d8311c330720ec0b32b996c3b5fd88c84144f19d3d06915ae3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\strict\\export\\sections\\coronal-articulated-radius-ulna.json",
+      "bytes": 1242,
+      "sha256": "3fc09404df633a40a793b4883bacda920a761c3bdf70107cddeff35a1a1e921c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\strict\\export\\sections\\offset-coronal-proximal-interosseous-open-interval.json",
+      "bytes": 928,
+      "sha256": "3654fda4d4a1a7db60de5685223d0788d0daa3b8b2c532a46bd33497fdca9b20"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\export\\sections\\coronal-articulated-radius-ulna.json",
+      "bytes": 1242,
+      "sha256": "3fc09404df633a40a793b4883bacda920a761c3bdf70107cddeff35a1a1e921c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\former-pre-antialias-review\\export\\sections\\offset-coronal-proximal-interosseous-open-interval.json",
+      "bytes": 928,
+      "sha256": "3654fda4d4a1a7db60de5685223d0788d0daa3b8b2c532a46bd33497fdca9b20"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\strict\\export\\sections\\coronal-articulated-radius-ulna.json",
+      "bytes": 1222,
+      "sha256": "4cb59fe861c5a58ea5945940492fbdae66ebe22febd764a526a5a68d87ce6e82"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-forearm-radius-ulna-r2\\canonical\\strict\\export\\sections\\offset-coronal-proximal-interosseous-open-interval.json",
+      "bytes": 928,
+      "sha256": "3654fda4d4a1a7db60de5685223d0788d0daa3b8b2c532a46bd33497fdca9b20"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}
